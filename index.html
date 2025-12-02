@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>JS Day-7 Task - 10 Questions</title>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-black text-white p-6 min-h-screen">
+
+<h1 class="text-5xl font-extrabold text-center mb-10 text-purple-300 drop-shadow-lg">Day-7 JavaScript Task – 10 Questions</h1>
+
+<div class="space-y-10 max-w-4xl mx-auto">
+
+    <!-- Q1 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-4">1. What are Events in JavaScript?</h2>
+        <ul class="list-disc pl-6 text-gray-200 space-y-1 mb-4">
+            <li>Beginner: Actions on webpage like <span class="text-green-300">click</span>, <span class="text-green-300">keypress</span>, <span class="text-green-300">scroll</span>.</li>
+            <li>Intermediate: <span class="text-yellow-300">Event listeners</span> respond to events.</li>
+            <li>Basic Level: An event is an action that happens on a webpage.</li>
+            <li>Advanced: Events create dynamic, interactive UI.</li>
+        </ul>
+        <h3 class="text-xl font-semibold text-green-300 mb-2">Example 1: Click Event</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>&lt;button id="btn"&gt;Click Me&lt;/button&gt;
+document.getElementById("btn").addEventListener("click", () =&gt; {
+  console.log("Button Clicked");
+});</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Button Clicked</pre>
+
+        <h3 class="text-xl font-semibold text-green-300 mt-4">Example 2: Keypress Event</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>document.addEventListener("keypress", () =&gt; {
+  console.log("A key was pressed");
+});</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">A key was pressed</pre>
+    </div>
+
+    <!-- Q2 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-4">2. Callback, Promises, Async & Await – Theory</h2>
+        <ul class="list-disc pl-6 text-gray-200 space-y-1 mb-4">
+            <li>Asynchronous operations handling.</li>
+            <li>Callback: <span class="text-green-300">function</span> passed to run after a task.</li>
+            <li>Promise: cleaner async handling.</li>
+            <li>Async/Await: readable code for async tasks.</li>
+        </ul>
+        <h3 class="text-xl font-semibold text-green-300 mb-2">Example 1: Callback</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>function greet(name, callback){
+  console.log("Hello " + name);
+  callback();
+}
+greet("Thiru", () =&gt; console.log("Welcome!"));</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Hello Thiru
+Welcome!</pre>
+
+        <h3 class="text-xl font-semibold text-green-300 mt-4">Example 2: Promise</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>let p = new Promise((resolve) =&gt; {
+  setTimeout(() =&gt; resolve("Data received"), 1000);
+});
+p.then((msg) =&gt; console.log(msg));</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Data received</pre>
+    </div>
+
+    <!-- Q3 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">3. Node.js Installation</h2>
+        <p class="text-gray-200 mb-3">Node.js installed successfully. Check versions:</p>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-green-300">node -v
+npm -v</pre>
+    </div>
+
+    <!-- Q4 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">4. VS Code Installation</h2>
+        <p class="text-gray-200">VS Code installed successfully. Recommended extensions: ES7 React Snippets, Prettier, Live Server.</p>
+    </div>
+
+    <!-- Q5 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">5. What is React? (Main Concept)</h2>
+        <ul class="list-disc pl-6 text-gray-200 space-y-1 mb-4">
+            <li>JS library to build UI with components.</li>
+            <li>Uses Virtual DOM, State, Props, JSX for dynamic UI.</li>
+        </ul>
+        <h3 class="text-xl font-semibold text-green-300 mb-2">Example 1: Component</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>function Hi(){ return &lt;h1&gt;Hi React&lt;/h1&gt;; }</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Hi React</pre>
+        <h3 class="text-xl font-semibold text-green-300 mt-2">Example 2: Props</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>function Welcome(props){ return &lt;h2&gt;Hello {props.name}&lt;/h2&gt;; }
+console.log(&lt;Welcome name="Thiru" /&gt;);</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Hello Thiru</pre>
+    </div>
+
+    <!-- Q6 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">6. How Much You Know in React?</h2>
+        <p class="text-gray-200 mb-4">Medium – 35%. Comfortable with components, props, useState, useEffect, conditional rendering, maps, basic routing.</p>
+        <h3 class="text-xl font-semibold text-green-300 mb-2">Example 1: useState</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>const [count, setCount] = useState(0);
+setCount(count + 1);</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">1</pre>
+        <h3 class="text-xl font-semibold text-green-300 mt-2">Example 2: useEffect</h3>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>useEffect(() =&gt; {
+  console.log("Component mounted");
+}, []);</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Component mounted</pre>
+    </div>
+
+    <!-- Q7 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">7. What is Your Goal in Life?</h2>
+        <p class="text-gray-200 mb-4">To become a strong MERN stack developer, learning deeply and explaining concepts clearly.</p>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-green-300">console.log("Learn React today");</pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Learn React today</pre>
+    </div>
+
+    <!-- Q8 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">8. Where Do You See Yourself in 3 Months?</h2>
+        <p class="text-gray-200 mb-4">Working in IT companies like TCS or Cognizant as a junior developer.</p>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-green-300">console.log("Applied to TCS");</pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Applied to TCS</pre>
+    </div>
+
+    <!-- Q9 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">9. JS Recap – Main Topics</h2>
+        <p class="text-gray-200 mb-4">Objects, Arrays, Functions basics.</p>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm overflow-x-auto"><code>const car = { brand: "BMW", color: "Black" };
+const nums = [10,20,30];
+function add(a,b){ return a+b; }
+console.log(add(5,10));</code></pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">15</pre>
+    </div>
+
+    <!-- Q10 -->
+    <div class="bg-gradient-to-br from-gray-800 to-gray-700 p-7 rounded-3xl shadow-2xl border border-purple-500/40">
+        <h2 class="text-3xl font-bold text-purple-300 mb-3">10. File & Folder Handling</h2>
+        <p class="text-gray-200 mb-4">Maintain project folders neatly; delete unwanted files weekly.</p>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-green-300">console.log("Folder 'Project1' created");</pre>
+        <pre class="bg-black/70 p-4 rounded-xl text-sm text-yellow-300">Folder 'Project1' created</pre>
+    </div>
+
+</div>
+</body>
+</html>
